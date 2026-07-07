@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>luyen tap switch case</title>
+</head>
+<body>
+<h2> bai swwithch dau tien</h2>
+<button onclick="kiemtra()">kiemtra</button>
+<div id="lan1"></div>
+<script>
+    function kiemtra() {
+        let browser = prompt("Enter browser name!");
+        let hienthi = "";
+
+        switch (browser) {
+            case "chrome":
+            case "Firefox":
+            case "Safari":
+            case "Opera":
+                hienthi = "Okay we support these browsers too";
+                break;
+            default:
+                hienthi ="We hope that this page looks ok!";
+
+        }
+        document.getElementById("lan1").innerText = hienthi;
+    }
+
+
+</script>
+</body>
+</html>
