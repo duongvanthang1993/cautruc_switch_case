@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>bai 2</title>
+</head>
+
+
+<body>
+<h2> bai so 2</h2>
+<button onclick="bai2()">bam vao day</button>
+<div id="thuc_hanh2"></div>
+<script>
+    function bai2() {
+        let a = prompt("nhap so vao");
+        let hienthi = "";
+        switch (a) {
+            case "0":
+                hienthi = "0";
+                break;
+            case "1":
+                hienthi = "1";
+                break;
+            case "2":
+            case "3":
+                hienthi = "2,3";
+                break;
+            default:
+                hienthi = "khong cos ket qua khong biet";
+        }
+        document.getElementById("thuc_hanh2").innerText = hienthi;
+    }
+
+</script>
+</body>
+</html>
