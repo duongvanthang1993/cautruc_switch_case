@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>kiem tra so</title>
+</head>
+<body>
+<h2>kiemtra so</h2>
+<button onclick="kiemtra()">an vao day</button>
+<div id="kiemtrachut"></div>
+<script>
+    function kiemtra() {
+        let a = prompt("nhap vao so");
+        let ketqua = "";
+        if (a > 0) {
+            ketqua = "1";
+        } else if (a < 0) {
+          ketqua ="-1";
+
+        } else {
+            ketqua = "0";
+        }
+        document.getElementById("kiemtrachut").innerText =ketqua;
+
+    }
+
+</script>
+
+</body>
+</html>
